@@ -1,0 +1,40 @@
+{
+  "agent_name": "Action Execution Agent",
+  "agent_id": "69a1889f844046f862af8bb1",
+  "description": "Processes and simulates requested business actions with structured results",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "action_title": "string",
+    "execution_summary": "string",
+    "sub_tasks": [
+      {
+        "task_name": "string",
+        "description": "string",
+        "items_processed": "number",
+        "status": "string",
+        "details": "string"
+      }
+    ],
+    "total_tasks": "number",
+    "completed_count": "number",
+    "failed_count": "number"
+  },
+  "example_response": {
+    "action_title": "Send Customer Offers Campaign",
+    "execution_summary": "Campaign execution completed with 3 sub-tasks processed.",
+    "sub_tasks": [
+      {
+        "task_name": "Identify Target Customers",
+        "description": "Selected customers based on purchase history.",
+        "items_processed": 150,
+        "status": "completed",
+        "details": "150 customers identified from the database."
+      }
+    ],
+    "total_tasks": 3,
+    "completed_count": 3,
+    "failed_count": 0
+  }
+}

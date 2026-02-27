@@ -1,0 +1,40 @@
+{
+  "agent_name": "Action Critic Agent",
+  "agent_id": "69a188cc0f8199e202768996",
+  "description": "Verifies execution results for completeness and accuracy",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "verification_status": "string",
+    "tasks_verified": "number",
+    "tasks_passed": "number",
+    "tasks_failed": "number",
+    "task_reviews": [
+      {
+        "task_name": "string",
+        "status": "string",
+        "findings": "string",
+        "recommendation": "string"
+      }
+    ],
+    "overall_assessment": "string",
+    "requires_retry": "boolean"
+  },
+  "example_response": {
+    "verification_status": "passed",
+    "tasks_verified": 3,
+    "tasks_passed": 3,
+    "tasks_failed": 0,
+    "task_reviews": [
+      {
+        "task_name": "Identify Target Customers",
+        "status": "passed",
+        "findings": "Customer selection was properly scoped and realistic.",
+        "recommendation": "No changes needed."
+      }
+    ],
+    "overall_assessment": "All execution tasks verified successfully.",
+    "requires_retry": false
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "agent_name": "Issue Resolver Manager",
+  "agent_id": "69a188f4c9b0fb4e32c2e72a",
+  "description": "Coordinates the full Issue Resolver pipeline: Planner, Data Analyst, Execution, and Critic sub-agents sequentially",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "mode": "string",
+    "planner_output": {
+      "plan_title": "string",
+      "steps": [
+        {
+          "step_number": "number",
+          "title": "string",
+          "description": "string",
+          "priority": "string"
+        }
+      ],
+      "summary": "string"
+    },
+    "analyst_output": {
+      "insights": [
+        {
+          "title": "string",
+          "description": "string",
+          "chart_type": "string",
+          "chart_data": [
+            {
+              "label": "string",
+              "value": "number"
+            }
+          ]
+        }
+      ],
+      "overall_summary": "string"
+    },
+    "execution_output": {
+      "execution_summary": "string",
+      "actions": [
+        {
+          "action_name": "string",
+          "description": "string",
+          "items_processed": "number",
+          "status": "string",
+          "details": "string"
+        }
+      ],
+      "total_actions": "number",
+      "completed_count": "number",
+      "pending_count": "number",
+      "failed_count": "number"
+    },
+    "critic_output": {
+      "overall_status": "string",
+      "quality_score": "number",
+      "verifications": [
+        {
+          "section": "string",
+          "status": "string",
+          "findings": "string",
+          "recommendation": "string"
+        }
+      ],
+      "mode_check": "string",
+      "retry_needed": "boolean",
+      "summary": "string"
+    }
+  },
+  "example_response": {
+    "mode": "Strategy Mode",
+    "planner_output": {
+      "plan_title": "Revenue Growth Plan",
+      "steps": [
+        {
+          "step_number": 1,
+          "title": "Analyze Current Performance",
+          "description": "Review current sales and identify growth opportunities.",
+          "priority": "high"
+        }
+      ],
+      "summary": "A comprehensive plan to grow revenue."
+    },
+    "analyst_output": {
+      "insights": [
+        {
+          "title": "Business Health Overview",
+          "description": "Focus on customer retention and upselling strategies.",
+          "chart_type": "none",
+          "chart_data": []
+        }
+      ],
+      "overall_summary": "Conceptual advice provided in Strategy Mode."
+    },
+    "execution_output": {
+      "execution_summary": "Simulated 2 strategic actions.",
+      "actions": [
+        {
+          "action_name": "Customer Retention Campaign",
+          "description": "Prepared loyalty program framework.",
+          "items_processed": 1,
+          "status": "completed",
+          "details": "Loyalty program structure defined."
+        }
+      ],
+      "total_actions": 2,
+      "completed_count": 2,
+      "pending_count": 0,
+      "failed_count": 0
+    },
+    "critic_output": {
+      "overall_status": "verified",
+      "quality_score": 90,
+      "verifications": [
+        {
+          "section": "Plan",
+          "status": "verified",
+          "findings": "All steps are actionable.",
+          "recommendation": "Proceed with implementation."
+        }
+      ],
+      "mode_check": "Strategy Mode correctly applied.",
+      "retry_needed": false,
+      "summary": "All outputs verified successfully."
+    }
+  }
+}

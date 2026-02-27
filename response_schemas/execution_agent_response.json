@@ -1,0 +1,40 @@
+{
+  "agent_name": "Execution Agent",
+  "agent_id": "69a1889fc9b0fb4e32c2e728",
+  "description": "Simulates business actions based on the plan with structured action results",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "execution_summary": "string",
+    "actions": [
+      {
+        "action_name": "string",
+        "description": "string",
+        "items_processed": "number",
+        "status": "string",
+        "details": "string"
+      }
+    ],
+    "total_actions": "number",
+    "completed_count": "number",
+    "pending_count": "number",
+    "failed_count": "number"
+  },
+  "example_response": {
+    "execution_summary": "Executed 3 business actions based on the improvement plan.",
+    "actions": [
+      {
+        "action_name": "Send Promotional Offers",
+        "description": "Prepared promotional offers for top customers.",
+        "items_processed": 50,
+        "status": "completed",
+        "details": "50 customer offers prepared and queued for delivery."
+      }
+    ],
+    "total_actions": 3,
+    "completed_count": 2,
+    "pending_count": 1,
+    "failed_count": 0
+  }
+}

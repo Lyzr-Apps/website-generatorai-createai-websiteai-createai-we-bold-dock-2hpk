@@ -1,0 +1,38 @@
+{
+  "agent_name": "Critic Agent",
+  "agent_id": "69a188cc78bb4ecc77c12ca6",
+  "description": "Verifies all outputs from other agents for completeness, correctness, and consistency",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "overall_status": "string",
+    "quality_score": "number",
+    "verifications": [
+      {
+        "section": "string",
+        "status": "string",
+        "findings": "string",
+        "recommendation": "string"
+      }
+    ],
+    "mode_check": "string",
+    "retry_needed": "boolean",
+    "summary": "string"
+  },
+  "example_response": {
+    "overall_status": "verified",
+    "quality_score": 92,
+    "verifications": [
+      {
+        "section": "Planner Output",
+        "status": "verified",
+        "findings": "All steps are actionable and clearly explained.",
+        "recommendation": "No changes needed."
+      }
+    ],
+    "mode_check": "Strategy Mode correctly applied across all agents.",
+    "retry_needed": false,
+    "summary": "All outputs passed quality verification with high confidence."
+  }
+}

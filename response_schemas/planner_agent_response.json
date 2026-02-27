@@ -1,0 +1,34 @@
+{
+  "agent_name": "Planner Agent",
+  "agent_id": "69a1889e45fd585f880a9094",
+  "description": "Analyzes business problems and creates step-by-step solution plans in simple non-technical language",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "plan_title": "string",
+    "mode": "string",
+    "steps": [
+      {
+        "step_number": "number",
+        "title": "string",
+        "description": "string",
+        "priority": "string"
+      }
+    ],
+    "summary": "string"
+  },
+  "example_response": {
+    "plan_title": "Increase Store Revenue Plan",
+    "mode": "Strategy Mode",
+    "steps": [
+      {
+        "step_number": 1,
+        "title": "Analyze Current Sales",
+        "description": "Review your current sales patterns to identify peak hours and slow periods.",
+        "priority": "high"
+      }
+    ],
+    "summary": "A comprehensive plan to boost store revenue through targeted improvements."
+  }
+}

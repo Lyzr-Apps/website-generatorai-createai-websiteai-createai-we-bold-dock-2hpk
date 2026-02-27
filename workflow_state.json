@@ -1,0 +1,105 @@
+{
+  "project": "BizAgent AI - Autonomous Business Assistant",
+  "agents": {
+    "planner_agent": {
+      "agent_id": "69a1889e45fd585f880a9094",
+      "name": "Planner Agent",
+      "role": "Business Strategy Planner",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "type": "sub-agent",
+      "parent_manager": "issue_resolver_manager"
+    },
+    "data_analyst_agent": {
+      "agent_id": "69a1889e71517abcd697bd79",
+      "name": "Data Analyst Agent",
+      "role": "Business Data Analyst",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "type": "sub-agent",
+      "parent_manager": "issue_resolver_manager"
+    },
+    "execution_agent": {
+      "agent_id": "69a1889fc9b0fb4e32c2e728",
+      "name": "Execution Agent",
+      "role": "Business Action Executor",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "type": "sub-agent",
+      "parent_manager": "issue_resolver_manager"
+    },
+    "critic_agent": {
+      "agent_id": "69a188cc78bb4ecc77c12ca6",
+      "name": "Critic Agent",
+      "role": "Quality Assurance Reviewer",
+      "provider": "anthropic",
+      "model": "claude-3-5-sonnet-latest",
+      "type": "sub-agent",
+      "parent_manager": "issue_resolver_manager"
+    },
+    "action_execution_agent": {
+      "agent_id": "69a1889f844046f862af8bb1",
+      "name": "Action Execution Agent",
+      "role": "Action Processor",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "type": "sub-agent",
+      "parent_manager": "action_executor_manager"
+    },
+    "action_critic_agent": {
+      "agent_id": "69a188cc0f8199e202768996",
+      "name": "Action Critic Agent",
+      "role": "Action Verification Specialist",
+      "provider": "anthropic",
+      "model": "claude-3-5-sonnet-latest",
+      "type": "sub-agent",
+      "parent_manager": "action_executor_manager"
+    },
+    "issue_resolver_manager": {
+      "agent_id": "69a188f4c9b0fb4e32c2e72a",
+      "name": "Issue Resolver Manager",
+      "role": "Issue Resolution Orchestrator",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "type": "manager",
+      "managed_agents": [
+        "69a1889e45fd585f880a9094",
+        "69a1889e71517abcd697bd79",
+        "69a1889fc9b0fb4e32c2e728",
+        "69a188cc78bb4ecc77c12ca6"
+      ]
+    },
+    "action_executor_manager": {
+      "agent_id": "69a188f5db8e0879c3c8f36e",
+      "name": "Action Executor Manager",
+      "role": "Action Execution Orchestrator",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "type": "manager",
+      "managed_agents": [
+        "69a1889f844046f862af8bb1",
+        "69a188cc0f8199e202768996"
+      ]
+    }
+  },
+  "workflow": {
+    "flow_1": {
+      "name": "Issue Resolver Flow",
+      "entry_agent": "69a188f4c9b0fb4e32c2e72a",
+      "pipeline": [
+        "69a1889e45fd585f880a9094",
+        "69a1889e71517abcd697bd79",
+        "69a1889fc9b0fb4e32c2e728",
+        "69a188cc78bb4ecc77c12ca6"
+      ]
+    },
+    "flow_2": {
+      "name": "Action Executor Flow",
+      "entry_agent": "69a188f5db8e0879c3c8f36e",
+      "pipeline": [
+        "69a1889f844046f862af8bb1",
+        "69a188cc0f8199e202768996"
+      ]
+    }
+  }
+}

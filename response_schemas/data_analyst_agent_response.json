@@ -1,0 +1,41 @@
+{
+  "agent_name": "Data Analyst Agent",
+  "agent_id": "69a1889e71517abcd697bd79",
+  "description": "Analyzes uploaded datasets to extract real metrics and generates structured insights in simple language",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "mode": "string",
+    "insights": [
+      {
+        "title": "string",
+        "description": "string",
+        "chart_type": "string",
+        "chart_data": [
+          {
+            "label": "string",
+            "value": "number"
+          }
+        ]
+      }
+    ],
+    "overall_summary": "string"
+  },
+  "example_response": {
+    "mode": "Data Mode",
+    "insights": [
+      {
+        "title": "Monthly Sales Trend",
+        "description": "Sales have been increasing steadily over the past 3 months.",
+        "chart_type": "line",
+        "chart_data": [
+          { "label": "January", "value": 15000 },
+          { "label": "February", "value": 18000 },
+          { "label": "March", "value": 22000 }
+        ]
+      }
+    ],
+    "overall_summary": "Your business shows a positive growth trend with strong performance in key categories."
+  }
+}

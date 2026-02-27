@@ -1,0 +1,76 @@
+{
+  "agent_name": "Action Executor Manager",
+  "agent_id": "69a188f5db8e0879c3c8f36e",
+  "description": "Coordinates the Action Executor pipeline: Action Execution and Action Critic sub-agents",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "action_title": "string",
+    "execution_result": {
+      "execution_summary": "string",
+      "sub_tasks": [
+        {
+          "task_name": "string",
+          "description": "string",
+          "items_processed": "number",
+          "status": "string",
+          "details": "string"
+        }
+      ],
+      "total_tasks": "number",
+      "completed_count": "number",
+      "failed_count": "number"
+    },
+    "verification_result": {
+      "verification_status": "string",
+      "tasks_verified": "number",
+      "tasks_passed": "number",
+      "tasks_failed": "number",
+      "task_reviews": [
+        {
+          "task_name": "string",
+          "status": "string",
+          "findings": "string",
+          "recommendation": "string"
+        }
+      ],
+      "overall_assessment": "string",
+      "requires_retry": "boolean"
+    }
+  },
+  "example_response": {
+    "action_title": "sample string",
+    "execution_result": {
+      "execution_summary": "sample string",
+      "sub_tasks": [
+        {
+          "task_name": "sample string",
+          "description": "sample string",
+          "items_processed": 0,
+          "status": "sample string",
+          "details": "sample string"
+        }
+      ],
+      "total_tasks": 0,
+      "completed_count": 0,
+      "failed_count": 0
+    },
+    "verification_result": {
+      "verification_status": "sample string",
+      "tasks_verified": 0,
+      "tasks_passed": 0,
+      "tasks_failed": 0,
+      "task_reviews": [
+        {
+          "task_name": "sample string",
+          "status": "sample string",
+          "findings": "sample string",
+          "recommendation": "sample string"
+        }
+      ],
+      "overall_assessment": "sample string",
+      "requires_retry": false
+    }
+  }
+}
